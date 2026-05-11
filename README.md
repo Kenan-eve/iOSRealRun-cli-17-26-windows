@@ -17,12 +17,20 @@
 
 ### Windows 发行版
 
-1. 下载并解压 `iOSRealRun.zip`。
+不想配置 Python 环境的用户，建议直接下载 Windows 发行版压缩包：
+
+- [下载 iOSRealRun.zip](https://github.com/Kenan-eve/iOSRealRun-cli-17-windows/releases/download/v1.0.0/iOSRealRun.zip)
+- [查看 v1.0.0 Release 页面](https://github.com/Kenan-eve/iOSRealRun-cli-17-windows/releases/tag/v1.0.0)
+
+使用步骤：
+
+1. 下载 `iOSRealRun.zip`，解压到一个普通英文路径目录，例如 `D:\iOSRealRun`。
 2. 如 Windows 无法识别设备，请先安装 iTunes，或安装 Apple Mobile Device USB Driver。
 3. 用数据线连接 iPhone/iPad，保持设备解锁，并在设备上点击“信任此电脑”。
 4. 在设备上开启开发者模式：设置 → 隐私与安全性 → 开发者模式。开启后需要重启设备并输入密码确认。
-5. 右键 `iOSRealRun.exe`，选择“以管理员身份运行”。
-6. 程序启动后会循环模拟路线，按 `Ctrl + C` 正常退出。
+5. 如需修改路线或速度，先编辑解压目录里的 `config.yaml` 和路线 `.txt` 文件。默认路线为 `HNroute.txt`，路线配置方法见下方“如何配置跑步轨迹”。
+6. 右键 `iOSRealRun.exe`，选择“以管理员身份运行”。
+7. 程序启动后会循环模拟路线，按 `Ctrl + C` 正常退出。
 
 第一次使用时如果报错，通常是设备连接、信任状态或 Apple 驱动尚未稳定。可以反复尝试以下操作：
 
