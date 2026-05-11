@@ -1,0 +1,16 @@
+.vscode/
+.claude/
+AGENTS.md
+CLAUDE.md
+*route.txt
+!HNroute.txt
+
+__pycache__/
+*.pyc
+build/
+dist/
+iOSRealRun.zip
+iOSRealRun-cli-17-open-source.zip
+iOSRealRun-cli-17-open-source-clean.zip
+.portable-git/
+MinGit.zip

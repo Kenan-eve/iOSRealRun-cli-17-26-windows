@@ -1,0 +1,10 @@
+pymobiledevice3==2.46.1
+qh3<1.0.0
+PyYAML==6.0.1
+geopy==2.4.1
+coloredlogs
+pyinstaller>=6.0
+
+# 注意：Windows + conda 环境下，sslpsk-pmd3 的 C 扩展链接到 libssl-1_1-x64.dll，
+# 但 conda 的 OpenSSL 库名为 libssl-3-x64.dll。需要手动复制 DLL：
+# cp %CONDA_PREFIX%\Library\bin\libssl-3-x64.dll %CONDA_PREFIX%\Lib\site-packages\sslpsk_pmd3\libssl-1_1-x64.dll

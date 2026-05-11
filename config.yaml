@@ -1,0 +1,4 @@
+v: 4.2
+routeConfig: "HNroute.txt"
+libimobiledeviceDir: "libimobiledevice"
+imageDir: "DeveloperDiskImage"
