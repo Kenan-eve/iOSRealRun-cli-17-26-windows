@@ -1,6 +1,6 @@
 pymobiledevice3==2.46.1
 qh3<1.0.0
-PyYAML==6.0.1
+PyYAML==6.0.3
 geopy==2.4.1
 coloredlogs
 pyinstaller>=6.0
