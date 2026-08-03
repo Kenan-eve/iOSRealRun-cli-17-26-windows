@@ -1,4 +1,4 @@
-pymobiledevice3==2.46.1
+pymobiledevice3==10.3.0
 qh3<1.0.0
 PyYAML==6.0.1
 geopy==2.4.1
